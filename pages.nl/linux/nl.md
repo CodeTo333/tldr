@@ -27,10 +27,10 @@
 
 `nl --number-format {{rz|ln|rn}}`
 
-- Specificeer de breedte van de nummering (standaard is 6):
+- Specificeer de breedte ([w]) van de nummering (standaard is 6):
 
 `nl --number-width {{kolombreedte}} {{pad/naar/bestand}}`
 
-- Gebruik een specifieke string om de regelnummers van de regels te scheiden (standaard is TAB):
+- Gebruik een specifieke string om de regelnummers van de regels te [s]cheiden (standaard is TAB):
 
 `nl --number-separator {{scheidingsteken}} {{pad/naar/bestand}}`
