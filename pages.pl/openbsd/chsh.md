@@ -1,7 +1,7 @@
 # chsh
 
-> Ta komenda jest aliasem `chpass`.
+> To polecenie jest aliasem `chpass`.
 
-- Pokaż dokumentację oryginalnej komendy:
+- Zobacz dokumentację oryginalnego polecenia:
 
 `tldr chpass`
